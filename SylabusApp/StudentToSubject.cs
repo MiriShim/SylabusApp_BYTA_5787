@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace SylabusApp
+namespace DAL
 {
     internal class StudentToSubject
     {

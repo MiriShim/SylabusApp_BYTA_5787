@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 
-namespace SylabusApp;
+namespace DAL;
 
 internal class Program
 {

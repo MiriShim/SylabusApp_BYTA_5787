@@ -8,7 +8,7 @@ using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace SylabusApp
+namespace DAL
 {
 
     internal class SylabusContext : DbContext

@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace SylabusApp.Migrations
+namespace DAL.Migrations
 {
     /// <inheritdoc />
     public partial class ver2 : Migration

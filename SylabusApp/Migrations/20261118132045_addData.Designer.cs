@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using SylabusApp;
+using DAL;
 
 #nullable disable
 
-namespace SylabusApp.Migrations
+namespace DAL.Migrations
 {
     [DbContext(typeof(SylabusContext))]
     [Migration("20261118132045_addData")]
