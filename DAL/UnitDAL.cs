@@ -9,6 +9,13 @@ namespace DAL
 {
     public class UnitDAL
     {
+        public void AddUnit(Unit u)
+        {
+            using SylabusContext ctx = new();
+            ctx.Units.Add(u);
+            ctx.SaveChanges();
+        }
+
         public List<Unit> GetAllUnits()
         {
             try

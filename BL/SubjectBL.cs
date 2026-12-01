@@ -1,4 +1,6 @@
-﻿using DAL;
+﻿
+using DAL;
+using Entities;
 using System.Collections;
 
 namespace BL
@@ -12,7 +14,7 @@ namespace BL
         public  List<Subject>  GetSubjects()
         {
             //קריאה לפונקציה ב- DAL
-            return new DAL.SubjectsDAL().GetAll();
+            return new  SubjectsDAL().GetAll();
         }
     }
 }

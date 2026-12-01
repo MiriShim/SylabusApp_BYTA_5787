@@ -5,14 +5,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DAL
+namespace Entities
 {
     public class SubUnit
     {
         public int Id { get; set; }
         public int ParentId { get; set; }
 
-        [DeleteBehavior(DeleteBehavior.Cascade)]
+         [DeleteBehavior(DeleteBehavior.Cascade)]
         public virtual Unit ParentUnit   { get; set; }
         public string Name { get; set; }
 

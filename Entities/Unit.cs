@@ -4,20 +4,19 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DAL
+namespace Entities
 {  
     public  class Unit
     {
-
         public int UnitId { get; set; }
         public string Name { get; set; }
         public  string Description   { get; set; }
-        public int EstimatedHours { get; set; } //משוער, מוערך
+        public int? EstimatedHours { get; set; } //משוער, מוערך
 
-        public int SubjectId { get; set; }
+        public int? SubjectId { get; set; }
 
-        public virtual  Subject Subject { get; set; }
+        public virtual  Subject? Subject { get; set; }
 
-        public virtual  ICollection<SubUnit>   SubUnits { get; set; }
+        public virtual  ICollection<SubUnit>?   SubUnits { get; set; }
     }
 }

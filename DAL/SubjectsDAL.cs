@@ -1,4 +1,5 @@
-﻿
+﻿global using Entities;
+
 namespace DAL
 {
     public class SubjectsDAL
@@ -7,7 +8,7 @@ namespace DAL
         {
         }
 
-        public List<Subject> GetAll()
+        public List< Subject> GetAll()
         {
             throw new NotImplementedException();
         }

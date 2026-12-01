@@ -11,6 +11,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{6
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI_WPF", "UI_WPF\UI_WPF.csproj", "{2460B8BA-8F25-4A1D-80B2-EA29BE13AAFA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entities", "Entities\Entities.csproj", "{F286C207-0234-4DD3-BF0C-05EED7753C11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "API\API.csproj", "{D997FA9C-2DBC-4671-BF2A-5A609CA12265}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +37,14 @@ Global
 		{2460B8BA-8F25-4A1D-80B2-EA29BE13AAFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2460B8BA-8F25-4A1D-80B2-EA29BE13AAFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2460B8BA-8F25-4A1D-80B2-EA29BE13AAFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F286C207-0234-4DD3-BF0C-05EED7753C11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F286C207-0234-4DD3-BF0C-05EED7753C11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F286C207-0234-4DD3-BF0C-05EED7753C11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F286C207-0234-4DD3-BF0C-05EED7753C11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D997FA9C-2DBC-4671-BF2A-5A609CA12265}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D997FA9C-2DBC-4671-BF2A-5A609CA12265}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D997FA9C-2DBC-4671-BF2A-5A609CA12265}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D997FA9C-2DBC-4671-BF2A-5A609CA12265}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
